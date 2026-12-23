@@ -6,3 +6,7 @@ build/
 !.env.example
 coverage/
 *.log
+.DS_Store
+
+# Development configuration files
+*.code-workspace
